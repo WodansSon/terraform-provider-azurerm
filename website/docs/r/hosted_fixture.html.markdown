@@ -14,7 +14,7 @@ Manages a Hosted Fixture.
 
 ```hcl
 resource "azurerm_hosted_fixture" "example" {
-  account_tier = "Standard"
+  account_tier = "Enterprise"
 }
 ```
 
@@ -22,7 +22,7 @@ resource "azurerm_hosted_fixture" "example" {
 
 The following arguments are supported:
 
-* `account_tier` - (Required) The account tier. Possible values are `Standard`, `Premium`, and `Ultra`.
+- `account_tier` - (Required) The account tier. Possible values are `Standard`, `Premium` and `Ultra`.
 
 ## Attributes Reference
 
