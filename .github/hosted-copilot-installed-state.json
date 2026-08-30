@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "packageIdentity": "terraform-azurerm-hosted-copilot",
-  "commit": "e0f27a51e75286c4aade23257458d081f2591a55",
-  "manifestHash": "498d5caf02f18fb36119637db1a78cb1b47cdee8224910a397fee5c2cc607c44",
+  "commit": "4ed68f08a5ec60f40600aefbd3d13e1ce5aa864f",
+  "manifestHash": "968fda19fe2fd3745e66f2735d7bf5bc49a2d95f465c70ff53a05fea4ef6eb8c",
   "files": [
     {
       "targetPath": ".github/copilot-instructions.md",
@@ -18,7 +18,7 @@
     },
     {
       "targetPath": ".github/instructions/azurerm-docs.instructions.md",
-      "hash": "09795f96c3bc230c33a830697136be64710dbd36dc09e70c53894e698461d401"
+      "hash": "447693313ebd3c080fee57f45d6fc6d0b602c14aa99d544670c7c650296756a4"
     },
     {
       "targetPath": ".github/skills/code-review/SKILL.md",
@@ -26,7 +26,7 @@
     },
     {
       "targetPath": "docs/HOSTED_COPILOT_CODE_REVIEW.md",
-      "hash": "789757618ee5df9bb89ab5e75bc31ed9f2754f7e4cd0297aa52f96db20ec2534"
+      "hash": "0312eaa3b4eb022784776ccd5f67673a2ef2e89bd4968b31476530cecb4d951f"
     }
   ]
 }
